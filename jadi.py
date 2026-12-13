@@ -2,8 +2,6 @@ import streamlit as st
 import pandas as pd
 import joblib
 
-from deploy import Dust, Dust_feed, Time, about
-
 st.set_page_config(
     page_title="Predictive Maintenance Dashboard",
     page_icon="⚙️",
@@ -27,7 +25,7 @@ def home():
    
     st.title("⚙️ Predictive Maintenance Dashboard")
 
-    st.image("Preventive to Predictive Maintenance/gambar 1.jpeg", use_container_width=True)
+    st.image("gambar 1.jpeg", use_container_width=True)
 
     st.subheader("Remaining Useful Life (RUL) Prediction")
 
