@@ -1,6 +1,6 @@
 import streamlit as st
 import pandas as pd
-import joblib
+import joblib==1.4.2
 
 st.set_page_config(
     page_title="Predictive Maintenance Dashboard",
